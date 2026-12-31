@@ -11,7 +11,7 @@
 <main>
 <p class="back"><a href="index.html">← Places Everyone</a></p>
 <h1>Privacy Policy</h1>
-<p class="muted">App: Places Everyone (iPhone and Android) · Last updated: December 22, 2026</p>
+<p class="muted">App: Places Everyone (iPhone and Android) · Last updated: December 31, 2026</p>
 
 <p><strong>Short version:</strong> Places Everyone does not collect, send or sell any of your data.
 Everything you enter stays on your phone unless you choose to share it yourself (a PDF, an image or a
@@ -20,7 +20,10 @@ backup file).</p>
 <h2>What the app stores</h2>
 <p>Events, guests, groups, tables and seating plans that you create are saved only on your device,
 inside the app's own storage. A guest card can hold a name, one or more phone numbers, a photo and
-your own notes; all of it stays on your device. We have no server, and the app has no account or sign-in.</p>
+your own notes, and, if you choose to fill them in, the guest's reply to the invitation, meal and allergies.
+The app also remembers the marks you make: who should not sit together, who has arrived, and whom you have sent
+their seat and what that picture said. All of it stays on your device. We have no server, and the app has no
+account or sign-in.</p>
 <p>The app also keeps, on your device only: saved versions of your seating plans (the ones you save and a few
 it saves automatically before risky changes; each is a full copy of the event, including its guests, in a
 separate file inside the app's storage), events you deleted in the last 30 days (Recently Deleted, see
@@ -33,6 +36,19 @@ taking one with the camera. The app keeps only a small copy (320&nbsp;px) on you
 the photo you pick; it does not browse your photo library. On iPhone, iOS asks your permission before
 the camera is used. Photos of guests you delete are removed the next time the app starts, unless a saved
 version of the plan or an event in Recently Deleted still contains that guest.</p>
+
+<h2>Venue floor plans</h2>
+<p>You can put a picture of the venue's floor plan under the hall: from your gallery, from the camera, or from
+an image or PDF file you pick with the system file picker. The app reads only what you pick and keeps one
+reduced copy (at most 2048&nbsp;px on its longer side; of a PDF, only the page you choose) on your device.
+The copy is included in backup files, and the floor plan is drawn in the setup sheet for the venue unless you
+hide it; seating charts, images of the plan and seat maps for guests do not contain it. A floor plan you remove
+is deleted the next time the app starts, unless another plan, a saved version or an event in Recently Deleted
+still uses it.</p>
+
+<h2>Guest lists from a file</h2>
+<p>You can paste a guest list or pick a CSV or Excel file with the system file picker. The app reads only the
+file you pick, on your device, and makes guests from it; nothing is uploaded.</p>
 
 <h2>Contacts</h2>
 <p>If you choose to import guests from Contacts, your phone shows its own system contact picker,
@@ -60,14 +76,19 @@ Permissions. Guests you already imported stay as they are.</li>
 <h2>Analytics, ads and tracking</h2>
 <p>None. The app contains no analytics, no advertising, no tracking and no third-party SDKs that
 collect data. It does not use your location or microphone. The camera and photo picker are used only
-when you add a guest photo yourself. On Android the app's only permission is Contacts, used only as
+when you add a guest photo or a floor plan yourself. On Android the app's only permission is Contacts, used only as
 described above. It has no internet, camera or storage permission: the camera and gallery open
 through the system's own apps.</p>
 
 <h2>Sharing</h2>
-<p>When you export a seating chart (PDF or image), the file is created on your device and goes only
-where you choose to send it using the system share menu. If you pick <em>Save Image</em> there,
-the plan image is added to your Photos; on iPhone, iOS asks your permission first. The app saves to
+<p>When you export something (a seating chart, plan image, place cards, a setup sheet for the venue or a kitchen
+sheet), the file is created on your device and goes only where you choose to send it using the system share menu.
+The kitchen sheet lists guests' names with their seats, meals and allergies, so send it only to those who need it.</p>
+<p>A seat map is a picture with a short text for one guest, couple or family. It shows the event, their names,
+their table and seat, and the hall; it does not contain other guests' names, phone numbers, notes, meals or
+allergies. You choose the app and the person to send it to: the app does not send anything by itself and does not
+see who received it.</p>
+<p>If you pick <em>Save Image</em> in the share menu, the image is added to your Photos; on iPhone, iOS asks your permission first. The app saves to
 Photos only when you choose this.</p>
 
 <h2>Calendar</h2>
@@ -80,7 +101,7 @@ date and opens the share menu, like a PDF.</p>
 <h2>Backup files</h2>
 <p>You can export one event or all events as a backup file (<code>.json</code>). The file contains
 everything in those events: event names and dates, tables, groups, seating and hall layout, and each guest's
-name, phone numbers, notes and photo. Saved plan versions are not included. The file is created on your
+name, phone numbers, notes, photo, reply, meal, allergies and arrival mark, and the venue floor plan if you added one. Saved plan versions are not included. The file is created on your
 device and leaves it only if you send or save it somewhere using the system share menu (for example
 Save to Files, a cloud drive or a chat), just like a PDF. It is not encrypted, so treat it like any
 document with your guests' personal details and share it only with people you trust.</p>
@@ -107,7 +128,7 @@ delete those versions (the app keeps at most 20 saved and 10 automatic versions 
 deleted guests and events are removed the next time the app starts, unless a version or an event in
 Recently Deleted still uses them. The safety copy of the data file is the previous session's data, so
 something you deleted for good can remain in it until the app saves again in a later session. Delete
-the app to remove all of its data, including Recently Deleted, versions and guest photos, from your
+the app to remove all of its data, including Recently Deleted, versions, guest photos and floor plans, from your
 device.
 Backup files you exported are yours: delete them wherever you saved or sent them.
 Copies may remain in your own device backups (for example iCloud Backup or Google backup, if you have
